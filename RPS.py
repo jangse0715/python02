@@ -9,11 +9,12 @@ def playRPS():
     cnt = [0, 0, 0]     # 승점 계산 요소
 
     print("\n총 다섯 판으로 이루어진 가위바위보 게임입니다.\n")
-
+    input()
+    print(" 가위 ! 바위 ")
     while True:
         total += 1
         com_choice = random.choice(choices)
-        user_choice = input("가위 ! 바위 ! 보 !\n")
+        user_choice = input("보 ! (입력해주세요)\n")
 # 입력 에러 방지 ; ** 유효성 검사 ! **
         if user_choice not in choices:
             print("\n급하셨군요? 내용을 확인하시고 다시 입력해주세요.")
